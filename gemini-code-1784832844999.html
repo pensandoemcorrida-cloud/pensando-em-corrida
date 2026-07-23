@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PENSANDO EM CORRIDA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="logo">🏃 PENSANDO EM CORRIDA</div>
+    <div class="subtitulo">Rumo ao pace de 5:20/km</div>
+  </div>
+
+  <div id="inicio" class="tela ativa">
+    <div class="card">
+      <div class="titulo-card">🔥 Treino de Hoje</div>
+      <p id="treinoHoje">Carregando...</p>
+    </div>
+
+    <div class="card">
+      <div class="titulo-card">📊 Progresso Semanal</div>
+      <p id="percentualTexto">0% concluído</p>
+      <div class="barra">
+        <div id="barraProgresso" class="preenchimento"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="titulo-card">📅 Próximos Treinos</div>
+      <table>
+        <tbody id="listaTreinos">
+          <tr><td>Carregando treinos...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="corrida" class="tela">
+    <div class="card">
+      <div class="titulo-card">🏃 Registro de Tiros</div>
+      <p style="margin-bottom:15px; color:#bbb;">Selecione a distância concluída:</p>
+      
+      <div class="botoes-tiro">
+        <button onclick="registrarTiroDirecto('400 m')" class="botao-tiro">Concluir 400m</button>
+        <button onclick="registrarTiroDirecto('800 m')" class="botao-tiro">Concluir 800m</button>
+        <button onclick="registrarTiroDirecto('1 km')" class="botao-tiro">Concluir 1km</button>
+      </div>
+
+      <h3 style="margin-top:25px; color:#00ff66;">📋 Histórico de Tiros do Dia</h3>
+      <div id="historicoTiros" class="historico-lista">
+        <p style="color:#777; font-size:16px; margin-top:10px;">Nenhum tiro registrado hoje.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="forca" class="tela">
+    <div class="card">
+      <div class="titulo-card">💪 Fortalecimento Muscular</div>
+      <p style="color:#aaa; margin-bottom: 20px;">Treinos de força para estabilidade e prevenção de lesões.</p>
+
+      <div class="exercicio-card">
+        <h4>🏋️ Treino A - Membros Inferiores</h4>
+        <ul class="lista-exercicios">
+          <li><strong>Agachamento livre:</strong> 3 séries × 12 repetições</li>
+          <li><strong>Afundo búlgaro:</strong> 3 séries × 10 repetições cada perna</li>
+          <li><strong>Elevação pélvica:</strong> 3 séries × 15 repetições</li>
+          <li><strong>Panturrilha em pé:</strong> 4 séries × 20 repetições</li>
+        </ul>
+      </div>
+
+      <div class="exercicio-card" style="margin-top:20px;">
+        <h4>🧘 Treino B - Core & Estabilidade</h4>
+        <ul class="lista-exercicios">
+          <li><strong>Prancha ventral:</strong> 3 séries (máximo tempo sustentado)</li>
+          <li><strong>Bird-Dog (Perdigueiro):</strong> 3 séries × 12 repetições</li>
+          <li><strong>Abdominal canivete:</strong> 3 séries × 15 repetições</li>
+          <li><strong>Ponte unilateral:</strong> 3 séries × 10 repetições cada perna</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="progresso" class="tela">
+    <div class="card">
+      <div class="titulo-card">📊 Estatísticas Gerais</div>
+      <p>Acompanhe o volume semanal e histórico dos seus treinos de corrida.</p>
+    </div>
+  </div>
+
+  <div id="perfil" class="tela">
+    <div class="card">
+      <div class="titulo-card">👤 Perfil do Atleta</div>
+      <p>Meta: Rumo ao pace de 5:20/km</p>
+    </div>
+  </div>
+
+  <div class="menu">
+    <div class="item-menu ativo" onclick="abrirTela('inicio', this)">
+      <span class="icone">🏠</span>Início
+    </div>
+    <div class="item-menu" onclick="abrirTela('corrida', this)">
+      <span class="icone">🏃</span>Corrida
+    </div>
+    <div class="item-menu" onclick="abrirTela('forca', this)">
+      <span class="icone">💪</span>Força
+    </div>
+    <div class="item-menu" onclick="abrirTela('progresso', this)">
+      <span class="icone">📊</span>Progresso
+    </div>
+    <div class="item-menu" onclick="abrirTela('perfil', this)">
+      <span class="icone">👤</span>Perfil
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
